@@ -17,14 +17,14 @@ public class WarPlayer extends Player{
         hand=new ArrayList<>();
         score=0;
     }
-    public void addCard(Card card){
+    public void storeCard(Card card){
         hand.add(card);
     }
     @Override
     public Card play(){
         return hand.remove(0);
     }
-    public void addPoint(){
+    public void awardPoint(){
         score++;
     }
     public int getScore(){

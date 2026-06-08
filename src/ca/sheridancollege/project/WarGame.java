@@ -14,7 +14,7 @@ public class WarGame {
     private WarPlayer p2;
 
     public WarGame(){
-        deck=new Deck();
+        deck=new Deck();    
     }
     public void addPlayers(WarPlayer a, WarPlayer b){
         p1=a;
@@ -23,10 +23,10 @@ public class WarGame {
     public void dealCards(){
         for(int i=0; i<deck.getCards().size(); i++){
             if(i%2 == 0){
-                p1.addCard(deck.getCards().get(i));
+                p1.storeCard(deck.getCards().get(i));
             }
             else{
-                p2.addCard(deck.getCards().get(i));
+                p2.storeCard(deck.getCards().get(i));
             }
         }
        
